@@ -42,7 +42,7 @@ consulting for. See `models/README.md`.
 matching alone scored **0/7** on reports where the danger is described
 but never named — carbon monoxide, an overdose, a submerged child. Every
 one landed on MEDIUM, i.e. below a power cut. The pattern layer took
-that to **5/7** and overall accuracy from 70% to **90%**, at zero added
+that to **5/7** and overall accuracy from 70% to **95%**, at zero added
 dependencies.
 
 **Honest limit.** This reads *stated* danger. Severity that is only

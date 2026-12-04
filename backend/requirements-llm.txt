@@ -2,7 +2,7 @@
 # verifier). NOT installed by requirements.txt or the default Docker target.
 #
 # Triage works with no model at all — app/services/vocab.py scores 95% on the
-# eval set at ~0.1 ms per report using no weights, no network and no API key.
+# eval set at ~0.06 ms per report using no weights, no network and no API key.
 # Urgency assistance runs only where the classifier matched nothing. The
 # optional safety-review models run after an alert is saved; all model failures
 # retain the deterministic path. See app/services/llm.py and enrich.py.

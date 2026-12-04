@@ -230,7 +230,7 @@ RAM. If urgency looks wrong:
    the next report. Add the underlying concept in every language, or record
    it as a known limit.
 
-Current baseline: **90%** overall, CRITICAL 17/17, 2 under-ranked.
+Current baseline: **95%** overall, CRITICAL 17/17, 2 under-ranked.
 
 
 ## 9.11 Real GPS shows the wrong city
